@@ -1,0 +1,22 @@
+# Data and generated artifacts
+/data/
+/output/
+/saved_models/
+*.pth
+*.pt
+*.npz
+*.npy
+*.log
+
+# Python and local configuration
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
